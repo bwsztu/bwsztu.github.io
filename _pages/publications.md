@@ -9,6 +9,32 @@ permalink: /publications
 
 # 📝 Publications 
 
+## 2026
+
+- Peng Liang, Genan Dai, `Bowen Zhang`📧. EASTAR: Event-Anchored Semantic and Task-Adaptive Region Representation Learning. ICDE, 2026. <a href="https://arxiv.org/pdf/2611.14990"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
+
+- Fuqiang Niu, `Bowen Zhang`, Junting Zhu, Qing Liao, Genan Dai, Hu Huang. Cause-CSD: A Challenge Multimodal Conversational Stance Cause Detection Dataset and Effective Method. Findings of ACL 2026, 2026. <a href="https://aclanthology.org/2026.findings-acl.1925.pdf"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
+
+- Fuqiang Niu, Zini Chen, Zhiyu Xie, Hu Huang, Qing Liao, Qianlong Wang, Genan Dai, `Bowen Zhang`📧. TwiUSD: A Benchmark Dataset and Structure-Aware LLM Framework for User Stance Detection. ACL 2026, 2026. <a href="https://aclanthology.org/2026.acl-long.2095.pdf"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
+
+- Fuqiang Niu, `Bowen Zhang`📧. SICI: A Semantic-Pragmatic Complexity Index Reveals Regime Shifts in LLM Stance Detection. Findings of EMNLP 2026, 2026. <a href="https://aclanthology.org/2026.findings-emnlp.1836.pdf"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
+
+- Fuqiang Niu, Zini Chen, Hu Huang, Genan Dai, `Bowen Zhang`📧. DualDet: A Dual-Task Detection Benchmark for Stance and Bot Detection on Social Media. ICWSM 2026, 2026. <a href="https://doi.org/10.1609/icwsm.v20i1.42788"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
+
+- Fuqiang Niu, Genan Dai, Yisha Lu, Jiayu Liao, Xiang Li, Jingyan Jiang, Hu Huang, `Bowen Zhang`📧. MT2-CSD and LLM-CRAN: A New Dataset and an LLM-Based Multi-Semantic Knowledge Fusion Model for Conversational Stance Detection. Neural Networks, 2026. <a href="https://arxiv.org/pdf/2506.21053"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
+
+- Fuqiang Niu, Yong Liao, Xiaojiang Peng, Hu Huang, `Bowen Zhang`📧. MEERA: Multimodal experts for evidence routing and sparse LLM adaptation in sentiment analysis. Pattern Recognition, 2026. <a href="https://doi.org/10.1016/j.patcog.2026.113922"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
+
+- Hu Huang, Genan Dai, Fuqiang Niu, Li Dong, Nan Yin, Xiaomao Fan, Senzhang Wang, Liwen Jing, `Bowen Zhang`📧. A survey of stance detection on social media: New directions and perspectives in the era of large language models. Expert Systems with Applications, 2026. <a href="https://arxiv.org/pdf/2409.15690"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
+
+- Jianyang Shi, `Bowen Zhang`, Amartansh Dubey, Ross Murch, Liwen Jing. Wifi-Gen: High-Resolution Indoor Imaging from Wifi Signals Using Generative AI. ICASSP 2026, 2026. <a href="https://arxiv.org/pdf/2401.04317"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
+
+- Zitao Guo, Changyang Jiang, Tianhong Zhao, Jinzhou Cao, Genan Dai, `Bowen Zhang`📧. ToPT: Task-Oriented Prompt Tuning for Urban Region Representation Learning. ICASSP 2026, 2026. <a href="https://arxiv.org/pdf/2602.01610"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
+
+- Zhiyu Xie, Fuqiang Niu, Genan Dai, Qianlong Wang, Li Dong, `Bowen Zhang`, Hu Huang. Rethinking Fusion: Disentangled Learning of Shared and Modality-Specific Information for Stance Detection. ICASSP 2026, 2026. <a href="https://arxiv.org/pdf/2601.21675"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
+
+- Genan Dai, Zini Chen, Yi Yang, `Bowen Zhang`📧. A Systematic Comparison of Prompting and Multi-Agent Methods for LLM-based Stance Detection. arXiv preprint, 2026. <a href="https://arxiv.org/pdf/2604.26319"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
+
 ## 2025
 - Cheng Peng, Guodong Li, Likang Lin, `Bowen Zhang`, Kun Zou, Sio Long Lo, Ah Chung Tsoi. A novel facial expression recognition method based on cross direction attention network. Engineering Applications of Artificial Intelligence, 2025. <a href="https://www.sciencedirect.com/science/article/pii/S0952197625012308"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
 
