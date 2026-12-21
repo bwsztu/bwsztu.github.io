@@ -47,7 +47,6 @@ permalink: /publications
 
 ## 2025
 
-- Xiangxu Wang, Jinzhou Cao, Tianhong Zhao, `Bowen Zhang`, Guanzhou Chen, Zhenhui Li, Haolin Chen, Wei Tu, Qingquan Li. ST-Camba: A decoupled-free spatiotemporal graph fusion state space model with linear complexity for efficient traffic forecasting. Information Fusion, 2025. <a href="https://doi.org/10.1016/j.inffus.2025.103495"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
 - Cheng Peng, Guodong Li, Likang Lin, `Bowen Zhang`, Kun Zou, Sio Long Lo, Ah Chung Tsoi. A novel facial expression recognition method based on cross direction attention network. Engineering Applications of Artificial Intelligence, 2025. <a href="https://www.sciencedirect.com/science/article/pii/S0952197625012308"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a>
 
 - Yongcheng Li, Lingcong Cai, Ying Lu, Cheng Lin, Yupeng Zhang, Jingyan Jiang, Genan Dai, `Bowen Zhang`, Jingzhou Cao, Xiangzhong Zhang, Xiaomao Fan. Domain-invariant representation learning via SAM for blood cell classification. Pattern Recognition, 2025. <a href="https://www.sciencedirect.com/science/article/pii/S0031320325006600"><i style="font-size: 20px;" class="fa fa-file-pdf"></i></a> <a href="https://github.com/AnoK3111/DoRL"><i style="font-size: 20px;" class="fab fa-fw fa-github"></i></a>
